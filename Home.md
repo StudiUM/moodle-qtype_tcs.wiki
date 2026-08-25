@@ -4,7 +4,7 @@ Concordance of reasoning is a question type that makes it possible to create [le
 * Reasoning questions can be read in 4 steps : a situation (1), an option (2), a new information (3) and a decision based on a scale (4). * * The default scale has 5 options, but it can be configured for each question.
 
 _Example of what students see for a Reasoning question._
-<img width="1907" height="839" alt="Capture d’écran du 2026-08-25 11-52-36" src="https://github.com/user-attachments/assets/a62ba3c3-eb46-480b-bcb9-407d9258521f" />
+<img alt="Capture d’écran du 2026-08-25 11-52-36" src="https://github.com/user-attachments/assets/a62ba3c3-eb46-480b-bcb9-407d9258521f" />
 
 
 * Judgment questions can be read in 3 steps : a situation (1), an option (2) and a decision based on a scale (3).
